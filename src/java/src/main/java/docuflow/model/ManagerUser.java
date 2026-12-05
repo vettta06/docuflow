@@ -5,7 +5,6 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-/** Пользователь с ролью руководителя, распределяющий организации между бухгалтерами. */
 public class ManagerUser extends User {
     public ManagerUser(Long id, String fullName, String email, String phone,
                        String passwordHash, LocalDateTime createdAt) {

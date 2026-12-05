@@ -3,7 +3,6 @@ package docuflow.model;
 import java.time.LocalDateTime;
 import java.util.List;
 
-/** Пользователь с ролью бухгалтера. */
 public class AccountantUser extends User {
     public AccountantUser(Long id, String fullName, String email, String phone,
                           String passwordHash, LocalDateTime createdAt) {

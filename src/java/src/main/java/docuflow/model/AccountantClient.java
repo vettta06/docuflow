@@ -1,6 +1,5 @@
 package docuflow.model;
 
-/** Связь бухгалтера с обслуживаемой организацией. */
 public class AccountantClient {
     private final Long id;
     private final Long accountantId;
